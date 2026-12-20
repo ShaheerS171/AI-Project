@@ -1,2 +1,3 @@
 # AI-Project
-Project made as the AI semester project
+Customer churn prediction with logistic regression.
+Dataset used : Telcho-customer-dataset (add link here)
