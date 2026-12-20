@@ -1,0 +1,23 @@
+# Trained model
+best_churn_model.pkl
+
+# Python environment
+venv/
+.venv/
+env/
+
+# Conda environment
+conda-env/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# Environment variables
+.env
+
+# System files
+.DS_Store
