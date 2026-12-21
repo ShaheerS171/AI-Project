@@ -1,6 +1,6 @@
 # Customer Churn Prediction App
 
-This project predicts whether a telecom customer is likely to leave the company using a trained machine learning model.
+This project predicts whether a telecom customer is likely to leave the company using a trained machine learning model. We have used the telecommunication customer churn IBM Dataset for training.
 
 ## Requirements
 
