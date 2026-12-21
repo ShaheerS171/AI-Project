@@ -13,7 +13,7 @@ This project predicts whether a telecom customer is likely to leave the company 
 Clone the repository:
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_LINK
+[git clone YOUR_GITHUB_REPOSITORY_LINK](https://github.com/ShaheerS171/AI-Project)
 cd YOUR_PROJECT_FOLDER
 ```
 
